@@ -117,10 +117,10 @@
 </div>
 
 <!-- ============ 今天 ============ -->
-<div class="sec" id="today">2026 / 11 / 23（周一）· 第 4 周 · SQL 开坑（减半补欠版）</div>
+<div class="sec" id="today">2026 / 11 / 30（周一）· 第 5 周 · SQL 基础补欠版</div>
 
 <div class="note">
-  <b>还是减半版，但这次换了技能。</b>W2、W3 的周记都没建（`week-log/` 里只有 W1），说明这两周技能基本没动。所以不按总表上 GROUP BY，本周只补最基础的 <b>SELECT / WHERE / ORDER BY</b>，技能总量 ≈2 小时。给你备好了本机练习台，<b>不用装 MySQL、不用注册账号</b>。
+  <b>还是减半版，连 GROUP BY 都先不上。</b>W2–W4 的周记都没建（`week-log/` 里只有 W1），`w4.sql` 也没建——上周连第一条 SELECT 都大概率没落地。所以本周只补最基础的 <b>SELECT / WHERE / ORDER BY</b>，技能总量 ≈1.5 小时，周四晚留空。补不完就一直补，基础不牢不往前赶。练习台还是本机那个，<b>不用装 MySQL、不用注册账号</b>。
 </div>
 
 <div class="card">
@@ -132,26 +132,26 @@
 </div>
 
 <div class="card">
-  <h2><span class="n">2</span>技能（今天 20 分钟 · SQL 第一眼）</h2>
-  <div class="hint">只看语法，别装数据库</div>
-  <label class="task"><span class="box"></span><span class="tx">认 SQL 长什么样：SELECT / FROM / WHERE<span class="tag must">本周重点</span><span class="tm"><em>20 分钟</em> · 从「基础 SELECT」那节开头看，记三件套就够</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">练习在本机台子上做，别跟视频装 MySQL<span class="tag">省事</span><span class="tm">`learning-notes/sql/sql.py` · Python 自带 sqlite，库和 30 行数据已建好</span></span></label>
-  <a class="vid" href="https://www.bilibili.com/video/BV1Cm421373b" target="_blank" rel="noopener"><span class="t">尚硅谷《MySQL 快速入门》→</span><span class="d">BV1Cm421373b · 从「基础 SELECT」看 20 分钟</span></a>
+  <h2><span class="n">2</span>技能（今天 20 分钟 · 重认三件套 + 敲第一条）</h2>
+  <div class="hint">前 15 分钟看视频，后 5 分钟动手</div>
+  <label class="task"><span class="box"></span><span class="tx">看「基础 SELECT」开头 15 分钟<span class="tag must">本周重点</span><span class="tm">只记三件套：SELECT 要哪几列 FROM 哪张表 WHERE 什么条件</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">本机敲出第一条 SQL<span class="tag">动手</span><span class="tm">5 分钟 · `python sql.py init` → `python sql.py "SELECT * FROM 成绩"`</span></span></label>
+  <a class="vid" href="https://www.bilibili.com/video/BV1Cm421373b" target="_blank" rel="noopener"><span class="t">尚硅谷《MySQL 快速入门》→</span><span class="d">BV1Cm421373b · 只看「基础 SELECT」开头 15 分钟，别跟视频装 MySQL</span></a>
 </div>
 
 <div class="card">
   <h2><span class="n">3</span>本周节奏（提前知道就不慌）</h2>
-  <div class="hint">技能 2 小时分散在 5 天，周六一块整的</div>
-  <label class="task"><span class="box"></span><span class="tx">周二：亲手敲出第一条 SQL<span class="tag must">重点</span><span class="tm">15 分钟 · `python sql.py init` 然后 `SELECT * FROM 成绩`</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周三：WHERE 的条件（比较 + AND/OR + LIKE）<span class="tm">15 分钟 · 写 3 条</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周四：ORDER BY 排序 + LIMIT 取前几行<span class="tm">15 分钟 · 写 3 条</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周五：9 条 SQL 归档成 w4.sql + 列期末范围清单<span class="tm">10 分钟 · 一次跑全</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周六：整块 60 分钟独立做 5 道题 + 20 分钟错题<span class="tm">对 3 题就算过</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周日：填 W4 周记 + push<span class="tm">20 分钟</span></span></label>
+  <div class="hint">技能 ≈1.5 小时，周四留空</div>
+  <label class="task"><span class="box"></span><span class="tx">周二：WHERE 筛选，写 3 条<span class="tm">15 分钟 · `learning-notes/sql/sql.py`</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周三：ORDER BY + LIMIT，写 3 条<span class="tm">15 分钟</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周四：技能休，只做每日固定 25 分钟<span class="tm">欠的太多先歇一晚，别攒焦虑</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周五：9 条 SQL 归档成 w4.sql<span class="tm">10 分钟 · `python sql.py -f w4.sql` 跑通就过</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周六：整块 40 分钟独立做 3 题 + 15 分钟错题<span class="tm">对 2 题就算过</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周日：建 W4 周记（3 行版也行）+ push<span class="tag must">唯一必须守住</span><span class="tm">20 分钟</span></span></label>
 </div>
 
 <div class="note">
-  <b>今天加起来 ≈ 55 分钟（含课内）。</b>做不完就只做「每天固定」+ 那 20 分钟视频，其余挪到明天。课内掉分比少学一条 SQL 严重得多。
+  <b>今天加起来 ≈ 45 分钟（含课内）。</b>做不完就只做「每天固定」+ 那 20 分钟技能。周日建周记这 20 分钟是整个体系唯一必须守住的节点。
 </div>
 
 <!-- ============ 每日循环 ============ -->
@@ -224,8 +224,8 @@
 </div>
 
 <div class="card">
-  <h2><span class="n">六</span>第 4 周 11/23 – 11/29 <span class="tag">本周</span></h2>
-  <div class="hint">SQL 开坑，量减半，只碰 SELECT / WHERE / ORDER BY</div>
+  <h2><span class="n">六</span>第 4 周 11/23 – 11/29 <span class="tag">已过</span></h2>
+  <div class="hint">SQL 开坑周，但 w4.sql 和 W4 周记都没产出 → 本周继续补</div>
   <label class="task"><span class="box"></span><span class="tx">周一：认 SELECT / FROM / WHERE 三件套<span class="tm">20 分钟 · 只看不装 MySQL</span></span></label>
   <label class="task"><span class="box"></span><span class="tx">周二–周四：本机 sqlite 各写 3 条（查、筛、排）<span class="tm">各 15 分钟 · `learning-notes/sql/sql.py`</span></span></label>
   <label class="task"><span class="box"></span><span class="tx">周五：9 条归档成 `w4.sql`，一次跑通<span class="tm">10 分钟</span></span></label>
@@ -234,12 +234,15 @@
 </div>
 
 <div class="card">
-  <h2><span class="n">七</span>第 5 周 11/30 – 12/6</h2>
-  <div class="hint">GROUP BY 分组统计（原第 4 周的内容顺延到这周）</div>
-  <label class="task"><span class="box"></span><span class="tx">周一：GROUP BY + COUNT / AVG / SUM（按班级算平均分）<span class="tm">25 分钟 · 还是在本机 sqlite 上练</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周三：自己写 3 条分组统计，再试一次 HAVING</span></label>
-  <label class="task"><span class="box"></span><span class="tx">周六：多表 JOIN 入门（成绩 × 班级）<span class="tm">60 分钟 · 这是 SQL 最值钱的一块</span></span></label>
-  <label class="task"><span class="box"></span><span class="tx">周日：W5 周记 + 把 SQL 笔记写进仓库</span></label>
+  <h2><span class="n">七</span>第 5 周 11/30 – 12/6 <span class="tag">本周</span></h2>
+  <div class="hint">补欠版：还是 SELECT / WHERE / ORDER BY，GROUP BY 顺延，技能 ≈1.5 小时</div>
+  <label class="task"><span class="box"></span><span class="tx">周一：看「基础 SELECT」15 分钟 + 敲第一条 SQL<span class="tm">20 分钟 · `python sql.py init` → 查成绩表</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周二：WHERE 写 3 条（≥80 / AND / LIKE）<span class="tm">15 分钟</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周三：ORDER BY + LIMIT 写 3 条<span class="tm">15 分钟</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周四：技能休，只做每日固定<span class="tm">25 分钟</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周五：9 条归档成 `w4.sql` 一次跑通<span class="tm">10 分钟</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周六：40 分钟独立做 3 题<span class="tm">对 2 题就算过 · 补错题 15 分钟</span></span></label>
+  <label class="task"><span class="box"></span><span class="tx">周日：建 W4 周记（3 行也行）+ push<span class="tag must">必须</span><span class="tm">30 分钟</span></span></label>
 </div>
 
 <!-- ============ 第6-8周 ============ -->
@@ -394,7 +397,7 @@
 </div>
 
 <div class="foot">
-  张雨婷 · 2026.11.22 更新（第 4 周）<br>
+  张雨婷 · 2026.11.29 更新（第 5 周）<br>
   目标：GPA 第一，技能每周 3–5 小时，作品集从第一天开始
 </div>
 
